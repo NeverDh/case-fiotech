@@ -1,0 +1,23 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider files
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.config
+
+# Others
+*.log
+*.vsix
